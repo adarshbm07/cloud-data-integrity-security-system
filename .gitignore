@@ -1,0 +1,29 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+
+# Secrets and credentials
+.env
+client_secrets.json
+credentials.json
+*.pem
+*.key
+
+# Generated data
+blockchain_data.json
+dataset.csv
+model.pkl
+
+# Uploaded files
+uploads/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Jupyter
+.ipynb_checkpoints/

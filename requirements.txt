@@ -1,0 +1,12 @@
+Flask
+pandas
+scikit-learn
+joblib
+matplotlib
+pycryptodome
+PyDrive
+groq
+google-api-python-client
+google-auth
+google-auth-oauthlib
+oauth2client
