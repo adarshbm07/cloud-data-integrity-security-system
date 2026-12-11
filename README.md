@@ -346,6 +346,6 @@ you intend to publish the repository under a particular license.
 
 ## 👨‍💻 Author
 
-**Adarsh B M**
+**Adarsha B M**
 
 GitHub: <https://github.com/adarshbm07>
